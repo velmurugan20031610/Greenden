@@ -24,7 +24,7 @@ Tailwind CSS – For responsive and modern styling
 🚀 How to View
 
 👉 Live Demo: [https://velmurugan20031610.github.io/Greenden/index.html]
-👉 GitHub Repository: [https://github.com/velmurugan20031610/Greenden/edit/main/]
+👉 GitHub Repository: [https://github.com/velmurugan20031610/Greenden/tree/main]
 
 Clone this repository and open index.html in your browser:
 
